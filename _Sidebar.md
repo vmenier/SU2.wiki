@@ -29,6 +29,7 @@
   * [[Turbulent ONERA M6]]
   * [[Optimal Shape Design of a Transonic Airfoil]]
   * [[Constrained Optimal Shape Design of a Fixed Wing]]
+  * [[Mesh adaptation]]
 * [[Developer Docs]]
   * [[Gitting Started]]
   * [[Developing SU2 on GitHub (Internal Developers)]]
