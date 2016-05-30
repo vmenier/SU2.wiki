@@ -8,7 +8,6 @@ Mesh adaptation is a non-linear problem that is solved using an itera- tive proc
 
 The following tools will be employed:
 
-* SU2 CFD : performs the direct and adjoint flow simulations.
+* SU2_CFD : performs the direct and adjoint flow simulations.
 * AMG : performs the error estimations of the solution, the anisotropic remeshing steps, and the solution interpolations.
 
-More details on mesh adaptation in general and on AMG are provided in Section 2.
