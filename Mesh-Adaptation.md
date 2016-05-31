@@ -50,8 +50,6 @@ These meshes and their corresponding solutions can be visualized using Vizir, a 
 
 SU2 meshes will be added as outputs shortly.
 
-## Results
-
 
 
 
