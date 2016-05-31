@@ -2,7 +2,11 @@
 
 To be able to run this tutorial, one must have installed the SU2 version that embeds the mesh adaptation script. Information on how to download and install this version can be found on the [[Mesh Adaptation]] page.
 
-
+The files necessary to run the 3D wedge case can be found in /Path/to/SU2/TestCases/mesh_adaptation/3D_WEDGE/. They include:
+- adap_wedge.cfg : SU2 input file, 
+- initial.meshb : initial (coarse) mesh of the 3D wedge geometry, 
+- initial_restart.solb : initial restart solution computed on initial.meshb, 
+- initial_mach.solb : initial mach number, which is used as the sensor for the mesh adaptation process.
 
 ## Problem setup
 
@@ -112,5 +116,4 @@ Figure (5): Adapted mesh after 3 adaptative iterations.
 ![Adap. Mach iteration 3](http://web.stanford.edu/~menier/su2_wiki/wedge_ite3_mach.png)
 
 Figure (6): Mach number after 3 adaptative iterations.
-
 
