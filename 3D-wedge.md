@@ -1,3 +1,9 @@
+## Resources
+
+To be able to run this tutorial, one must have installed the SU2 version that embeds the mesh adaptation script. Information on how to download and install this version can be found on the [[Mesh Adaptation]] page.
+
+
+
 ## Problem setup
 
 This example uses the geometry and the flow conditions of the 3D Onera M6 wing test case: https://github.com/su2code/SU2/wiki/Inviscid-ONERA-M6. 
