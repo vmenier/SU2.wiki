@@ -31,6 +31,8 @@
   * [[Constrained Optimal Shape Design of a Fixed Wing]]
   * [[Mesh adaptation]]
     * [[3D wedge]]
+    * [[Onera M6 wing]]
+    * [[Transonic CRM]]
 * [[Developer Docs]]
   * [[Gitting Started]]
   * [[Developing SU2 on GitHub (Internal Developers)]]
