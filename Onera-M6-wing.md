@@ -1,6 +1,10 @@
+## Goals
+
+
+
 ## Problem setup
 
-This example uses the geometry and the flow conditions of the 3D Onera M6 wing test case: https://github.com/su2code/SU2/wiki/Inviscid-ONERA-M6. 
+This example uses the geometry and the flow conditions of [[Inviscid ONERA M6]]. 
 
 - Freestream Pressure = 101325.0 N/m2
 - Freestream Temperature = 288.15 K
@@ -8,6 +12,7 @@ This example uses the geometry and the flow conditions of the 3D Onera M6 wing t
 - Angle of attack (AoA) = 3.06 deg
 
 The goal of this mesh adaptation is to accurately capture the typical "lambda" shock along the upper surface of the lifting wing, by creating anisotropic mesh elements along the shock's directions of anisotropy.
+The Mach number is used as the sensor for the mesh adaptation.
 
 ## Configuration file options
 
@@ -114,5 +119,4 @@ Figure (7): Surface mesh of the wing after adaptive iteration 6.
 ![Ite 6 mach](http://web.stanford.edu/~menier/su2_wiki/m6_ite6_wing_mach.png)
 
 Figure (8): Mach number after adaptive iteration 6.
-
 
