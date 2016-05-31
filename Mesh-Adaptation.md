@@ -1,8 +1,9 @@
 
+![Mesh adaptation algorithm](http://web.stanford.edu/~menier/su2_wiki/adap_amg_su2_collage.png)
 
 ## Goals
 
-Upon completion of this tutorial, the user will be familiar with performing an anisotropic mesh adaptation of the flow around a 3D geometry, using the SU2 suite and AMG, the adaptive remesher developed at Inria (France). The whole adaptive process is driven by a python script and does not require any knowledge about mesh adaptation from the user.
+Upon completion of one of these tutorials, the user will be familiar with performing an anisotropic mesh adaptation of the flow around a 3D geometry, using the SU2 suite and AMG, the adaptive remesher developed at Inria (France). The whole adaptive process is driven by a python script and does not require any knowledge about mesh adaptation from the user.
 
 Mesh adaptation is a non-linear problem that is solved using an iterative process presented in Figure 1, where H, S and M denote respectively meshes, solutions and metrics.
 
@@ -14,6 +15,12 @@ The following tools will be employed:
 
 * SU2_CFD : performs the direct and adjoint flow simulations.
 * AMG : performs the error estimations of the solution, the anisotropic remeshing steps, and the solution interpolations.
+
+The three test cases we present here are the following:
+
+- [[3D wedge]] : simple geometry, oblique shock capturing,  light meshes (10000 vertices), 
+- [[Onera M6 wing]] : capture of a lambda shock, around 136000 vertices in the final mesh, 
+- [[Transonic CRM]] : half wing body configuration, capture of shocks on the geometry and of wake vortices, around 3 Million vertices in the final mesh.
 
 ## Resources
 
@@ -44,7 +51,6 @@ These meshes and their corresponding solutions can be visualized using Vizir, a 
 SU2 meshes will be added as outputs shortly.
 
 ## Results
-
 
 
 
