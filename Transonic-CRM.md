@@ -59,10 +59,10 @@ ADAP_HGRAD= 1.3
 To run the mesh adaptation, move to the directory containing the initial mesh (m6_ini.meshb) and the configuration file (adap_ONERAM6.cfg). Then, run the following command:
 
 ```
-  $ python mesh_adaptation_amg.py -f adap_ONERAM6.cfg
+  $ python mesh_adaptation_amg.py -f adap_euler_CRM.cfg 
 ```
 
-Add "-n 20" if you want to run the CFD in parallel (20 cores).
+Due to the relatively high complexity of this case, it is recommended to run the CFD in parallel. To do so, add "-n 20" to use 20 cores for instance.
 
 This creates the ./ADAP directory that contains the following output files:
 
@@ -72,9 +72,6 @@ This creates the ./ADAP directory that contains the following output files:
 - ite.i.C.solb : sensor solution computed on ite.i.C.meshb,
 - ite.i.C_restart.solb : corresponding restart solution,
 - ite.i.C_history.dat : convergence history.
-
-
-## Problem setup
 
 ## Results
 
@@ -121,4 +118,3 @@ Figure (7): Final wake.
 ![Adap. Mach](http://web.stanford.edu/~menier/su2_wiki/CRM_clip_3.png)
 
 Figure (8): Perpendicular cuts in the final mesh.
-
