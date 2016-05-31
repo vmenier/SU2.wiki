@@ -67,3 +67,22 @@ This creates the ./ADAP directory that contains the following output files:
 - ite.i.C.solb : sensor solution computed on ite.i.C.meshb,
 - ite.i.C_restart.solb : corresponding restart solution,
 - ite.i.C_history.dat : convergence history.
+
+## Results
+
+![Adap. Initial Mach](http://web.stanford.edu/~menier/su2_wiki/wedge_initial_mesh.png)
+Figure (1): Initial mesh.
+
+![Adap. Initial Mach](http://web.stanford.edu/~menier/su2_wiki/wedge_initial_mach.png)
+Figure (2): Mach number on the initial mesh.
+
+![Adap. Mach iteration 1](http://web.stanford.edu/~menier/su2_wiki/wedge_ite1_mesh.png)
+Figure (3): Adapted mesh after the first adaptative iteration.
+
+![Adap. Mach iteration 1](http://web.stanford.edu/~menier/su2_wiki/wedge_ite1_mach.png)
+Figure (4): Mach number after the first adaptative iteration.
+
+
+
+
+
