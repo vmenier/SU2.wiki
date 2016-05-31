@@ -78,27 +78,16 @@ This creates the ./ADAP directory that contains the following output files:
 
 Using this configuration file, three adapted meshes are generated at a mesh complexity of 1500, which corresponds approximately to generating meshes containing around 10000 vertices.
 
-A summary of the meshes generated is presented in Table
+A summary of the meshes generated is presented in Table 1. Views of the couple mesh/solution for different stages of the algorithm are shown in Figures 1 to 6. 
 
-Markdown | Less | Pretty
+Iteration | Complexity |  Number of vertices
 --- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+Initial mesh | na | 11250
+1 | 1500 | 6515
+2 | 1500 | 7145
+3 | 1500 | 10561
 
-{| class="wikitable"
-|-
-! Iteration
-! Complexity
-! Number of vertices
-|-
-| Initial mesh
-| na
-| 12000
-|-
-| row 2, cell 1
-| row 2, cell 2
-| row 2, cell 3
-|}
+Table (1): Summary of the meshes generated throughout the adaptive process.
 
 ![Adap. Initial Mach](http://web.stanford.edu/~menier/su2_wiki/wedge_initial_mesh.png)
 
@@ -123,6 +112,5 @@ Figure (5): Adapted mesh after 3 adaptative iterations.
 ![Adap. Mach iteration 3](http://web.stanford.edu/~menier/su2_wiki/wedge_ite3_mach.png)
 
 Figure (6): Mach number after 3 adaptative iterations.
-
 
 
