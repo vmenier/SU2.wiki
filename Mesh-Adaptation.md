@@ -4,7 +4,7 @@
 
 Upon completion of this tutorial, the user will be familiar with performing an anisotropic mesh adaptation of the flow around a 3D geometry, using the SU2 suite and AMG, the adaptive remesher developed at Inria (France). The whole adaptive process is driven by a python script and does not require any knowledge about mesh adaptation from the user.
 
-Mesh adaptation is a non-linear problem that is solved using an itera- tive process presented in Figure 1, where H, S and M denote respectively meshes, solutions and metrics.
+Mesh adaptation is a non-linear problem that is solved using an iterative process presented in Figure 1, where H, S and M denote respectively meshes, solutions and metrics.
 
 ![Mesh adaptation algorithm](http://web.stanford.edu/~menier/su2_wiki/mesh_adaptation_su2_amg.png)
 
@@ -38,11 +38,46 @@ Also, one needs to have a compiled version of AMG installed, and the {\tt PATH} 
 
 This example uses the geometry and the flow conditions of the 3D Onera M6 wing test case: https://github.com/su2code/SU2/wiki/Inviscid-ONERA-M6. 
 
-
 - Freestream Pressure = 101325.0 N/m2
 - Freestream Temperature = 288.15 K
 - Freestream Mach number = 0.8395
 - Angle of attack (AoA) = 3.06 deg
 
-
 The goal of this mesh adaptation is to accurately capture the typical "lambda" shock along the upper surface of the lifting wing, by creating anisotropic mesh elements along the shock's directions of anisotropy.
+
+## Configuration file options
+
+The key configuration file options are highlighted here:
+
+```
+% ------- MESH ADAPTATION PARAMETERS ------
+%
+% Desired mesh complexities
+ADAP_COMPLEXITIES= (16000, 32000)
+%
+% Number of sub-iterations at each mesh complexity
+ADAP_SUBITE= (3, 3)
+%
+% Use an initial solution? (YES or NO)
+ADAP_RESTART= NO
+% (if YES), name of the initial mesh
+ADAP_INI_MESH_FILE= initial.meshb
+% (if YES) name of the initial SU2 restart solution
+ADAP_INI_RESTART_FILE= initial.solb
+% (if YES) name of the initial sensor solution
+ADAP_INI_SENSOR_FILE= initial_mach.solb
+%
+% Use a (fine) back mesh for surface reprojection? (YES or NO)
+ADAP_BACK= YES
+% If YES, specify the name of the back mesh
+ADAP_BACK_NAME= m6_back
+%
+% Maximal edge sized allowed through the mesh adaptation
+ADAP_HMAX= 0.0001
+% Minimal edge size
+ADAP_HMIN= 70
+% Required mesh gradation
+ADAP_HGRAD= 1.3
+```
+
+
