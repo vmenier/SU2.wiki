@@ -93,6 +93,8 @@ To run the mesh adaptation, move to the directory containing the initial mesh (m
   $ python mesh_adaptation_amg.py -f adap_ONERAM6.cfg
 ```
 
+Add "-n 20" if you want to run the CFD in parallel (20 cores).
+
 This creates the ./ADAP directory that contains the following output files:
 
 - ./initial_solution : a directory in which the initial solution was computed,
