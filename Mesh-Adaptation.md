@@ -89,7 +89,7 @@ ADAP_HGRAD= 1.3
 
 To run the mesh adaptation, move to the directory containing the initial mesh (m6_ini.meshb) and the configuration file (adap_ONERAM6.cfg). Then, run the following command:
 
-``
+```
   $ python mesh_adaptation_amg.py -f adap_ONERAM6.cfg
 ```
 
