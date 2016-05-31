@@ -1,6 +1,6 @@
 ## Goal
 
-Upon completion of this tutorial, the user will be familiar with performing an anisotropic mesh adaptation of the flow around a 3D geometry. This simple wedge geometry makes it possible to generate small meshes and thus to run the whole adaptive process rapidly on a laptop.s
+Upon completion of this tutorial, the user will be familiar with performing an anisotropic mesh adaptation of the flow around a 3D geometry. This simple wedge geometry makes it possible to generate small meshes and thus to run the whole adaptive process on a laptop quickly.
 
 ## Resources
 
