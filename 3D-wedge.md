@@ -1,25 +1,31 @@
+## Goal
+
+Upon completion of this tutorial, the user will be familiar with performing an anisotropic mesh adaptation of the flow around a 3D geometry. This simple wedge geometry makes it possible to generate small meshes and thus to run the whole adaptive process rapidly on a laptop.s
+
 ## Resources
 
-To be able to run this tutorial, one must have installed the SU2 version that embeds the mesh adaptation script. Information on how to download and install this version can be found on the [[Mesh Adaptation]] page.
+To be able to run this tutorial, one must have the SU2 version that embeds the mesh adaptation script installed. Information on how to download and install this version are provided on the [[Mesh Adaptation]] page.
 
 The files necessary to run the 3D wedge case can be found in /Path/to/SU2/TestCases/mesh_adaptation/3D_WEDGE/.
 
 They include:
 - adap_wedge.cfg : SU2 input file, 
-- initial.meshb : initial (coarse) mesh of the 3D wedge geometry, 
-- initial_restart.solb : initial restart solution computed on initial.meshb, 
-- initial_mach.solb : initial mach number, which is used as the sensor for the mesh adaptation process.
+- wedge.meshb : initial (coarse) mesh of the 3D wedge geometry, 
+- initial_restart.solb (optional) : initial restart solution computed on initial.meshb, 
+- initial_mach.solb (optional) : initial mach number, which is used as the sensor for the mesh adaptation process.
 
 ## Problem setup
 
-This example uses the geometry and the flow conditions of the 3D Onera M6 wing test case: https://github.com/su2code/SU2/wiki/Inviscid-ONERA-M6. 
+This example uses the geometry and the flow conditions of the [[Inviscid Supersonic Wedge]] case. 
 
-- Freestream Pressure = 101325.0 N/m2
-- Freestream Temperature = 288.15 K
-- Freestream Mach number = 0.8395
-- Angle of attack (AoA) = 3.06 deg
+- Freestream Pressure = 100000 Pa
+- Freestream Temperature = 300 K
+- Freestream Mach number = 2.0
+- Angle of attack (AoA) = 0.0 deg
 
-The goal of this mesh adaptation is to accurately capture the typical "lambda" shock along the upper surface of the lifting wing, by creating anisotropic mesh elements along the shock's directions of anisotropy.
+This mesh adaptation is based on the Mach number in order to accurately capture the oblique shock that is caused by a discontinuity of the lower wall.
+
+The 3D mesh used here is the extruded version of the one used for the 2D [[Inviscid Supersonic Wedge]] case. 
 
 ## Configuration file options
 
@@ -118,4 +124,3 @@ Figure (5): Adapted mesh after 3 adaptative iterations.
 ![Adap. Mach iteration 3](http://web.stanford.edu/~menier/su2_wiki/wedge_ite3_mach.png)
 
 Figure (6): Mach number after 3 adaptative iterations.
-
