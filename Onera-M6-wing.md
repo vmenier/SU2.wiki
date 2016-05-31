@@ -70,7 +70,7 @@ This creates the ./ADAP directory that contains the following output files:
 
 ## Results
 
-Using this configuration file, 6 adapted meshes are generated at mesh complexities 16000 or 32000. A summary of the meshes generated is presented in Table 1. Views of the couple mesh/solution for different stages of the algorithm are shown in Figures 1 to 6. 
+Using this configuration file, 6 adapted meshes are generated at mesh complexities 16000 or 32000. A summary of the meshes generated is presented in Table 1. Views of the couple mesh/solution for different stages of the algorithm are shown in Figures 1 to 8. 
 
 Iteration | Complexity |  Number of vertices
 --- | --- | ---
@@ -83,6 +83,36 @@ Initial mesh | na | 29410
 6 | 32000 | 135983
 
 
-![Adap. Initial Mach](http://web.stanford.edu/~menier/su2_wiki/m6_ini_domain.png)
+![Adap. Initial Domain](http://web.stanford.edu/~menier/su2_wiki/m6_ini_domain.png)
 
 Figure (1): Large view of the initial mesh.
+
+![Adap. Initial wing mesh](http://web.stanford.edu/~menier/su2_wiki/m6_ini_wing_mesh.png)
+
+Figure (2): Initial surface mesh of the wing.
+
+![Adap. Initial Mach](http://web.stanford.edu/~menier/su2_wiki/m6_ini_wing_mach.png)
+
+Figure (3): Initial Mach number.
+
+![Ite 1 wing](http://web.stanford.edu/~menier/su2_wiki/m6_ite1_wing_mesh.png)
+
+Figure (4): Surface mesh of the wing after the first adaptive iteration.
+
+![Ite 1 mach](http://web.stanford.edu/~menier/su2_wiki/m6_ite1_wing_mach.png)
+
+Figure (5): Mach number after the first adaptive iteration.
+
+![Ite 6 dom](http://web.stanford.edu/~menier/su2_wiki/m6_ite6_domain.png)
+
+Figure (6): Surface mesh of the domain after adaptive iteration 6.
+
+![Ite 6 wing](http://web.stanford.edu/~menier/su2_wiki/m6_ite6_wing_mesh.png)
+
+Figure (7): Surface mesh of the wing after adaptive iteration 6.
+
+![Ite 6 mach](http://web.stanford.edu/~menier/su2_wiki/m6_ite6_wing_mach.png)
+
+Figure (8): Mach number after adaptive iteration 6.
+
+
