@@ -82,15 +82,15 @@ Figure (2): Mach number on the initial mesh.
 
 Figure (3): Adapted mesh after the first adaptative iteration.
 
-![Adap. Mach iteration 1](http://web.stanford.edu/~menier/su2_wiki/wedge_ite1_mach.png)
+![Adap. Mach iteration 1](http://web.stanford.edu/~menier/su2_wiki/wedge_ite1_sol.png)
 
 Figure (4): Mach number after the first adaptative iteration.
 
-![Adap. Mach iteration 3](http://web.stanford.edu/~menier/su2_wiki/wedge_ite1_mesh.png)
+![Adap. Mach iteration 3](http://web.stanford.edu/~menier/su2_wiki/wedge_ite3_mesh.png)
 
 Figure (5): Adapted mesh after 3 adaptative iterations.
 
-![Adap. Mach iteration 3](http://web.stanford.edu/~menier/su2_wiki/wedge_ite1_mach.png)
+![Adap. Mach iteration 3](http://web.stanford.edu/~menier/su2_wiki/wedge_ite3_mach.png)
 
 Figure (6): Mach number after 3 adaptative iterations.
 
