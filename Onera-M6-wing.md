@@ -1,10 +1,10 @@
 ## Goals
 
-
+Upon completion of this tutorial, the user will be familiar with performing an anisotropic mesh adaptation of the flow around a 3D geometry. Geometrical complexity is added compared to the [[3D wedge]] case.
 
 ## Problem setup
 
-This example uses the geometry and the flow conditions of [[Inviscid ONERA M6]]. 
+This example uses the geometry and the flow conditions of the [[Inviscid ONERA M6]] case. 
 
 - Freestream Pressure = 101325.0 N/m2
 - Freestream Temperature = 288.15 K
@@ -119,4 +119,3 @@ Figure (7): Surface mesh of the wing after adaptive iteration 6.
 ![Ite 6 mach](http://web.stanford.edu/~menier/su2_wiki/m6_ite6_wing_mach.png)
 
 Figure (8): Mach number after adaptive iteration 6.
-
