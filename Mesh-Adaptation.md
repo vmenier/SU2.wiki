@@ -99,9 +99,10 @@ This creates the ./ADAP directory that contains the following output files:
 
 - ./initial_solution : a directory in which the initial solution was computed,
 - AMG.i.C.job, SU2.i.C.job : the logs of AMG and SU2, i being the current iteration number and C being the corresponding mesh complexity, 
-- ite.i.C.meshb : adapted mesh generated at iteration i and complexity C.
-- ite.i.C.solb : sensor solution computed on ite.i.C.meshb.
-- ite.i.C_restart.solb : corresponding restart solution.
+- ite.i.C.meshb : adapted mesh generated at iteration i and complexity C,
+- ite.i.C.solb : sensor solution computed on ite.i.C.meshb,
+- ite.i.C_restart.solb : corresponding restart solution,
+- ite.i.C_history.dat : convergence history.
 
 ## Visualization
 
