@@ -62,7 +62,7 @@ ADAP_HMIN= 0.000001
 ADAP_HGRAD= 1.3
 ```
 
--  ADAP_COMPLEXITIES and ADAP_SUBITE : these two keywords define how many iterations of the mesh adaptation loop will be performed and at which mesh complexity. Here for instance, 3 iterations will be performed at mesh complexity $16\,000$ and 3 at 32000 (6 is then the total number of iterations). The mesh complexity  and is correlated to the number of nodes in the adapted mesh: the higher the complexity, the bigger the final mesh.
+-  ADAP_COMPLEXITIES and ADAP_SUBITE : these two keywords define how many iterations of the mesh adaptation loop will be performed and at which mesh complexity. Here for instance, 3 iterations will be performed at mesh complexity 1500. The mesh complexity  and is correlated to the number of nodes in the adapted mesh: the higher the complexity, the bigger the final mesh.
 -  ADAP_RESTART : if set to YES, the algorithm will start from an initial mesh, restart solution, and sensor, whose names are specified using the keywords ADAP_INI_MESH_FILE, ADAP_INI_RESTART_FILE, and ADAP_INI_SENSOR_FILE, respectively. The restart solution is read by the SU2 to restart the simulation, and the sensor solution is the scalar solution on which the adaptation is based (here, the Mach number).
 - ADAP_BACK : if set to YES, a mesh is used to reproject points onto the surface. The name of this mesh is given by ADAP_BACK_NAME, and must be fine enough for the projection to be accurate.
 -  ADAP_HMAX, ADAP_HMIN and ADAP_HGRAD : define the maximal and minimum edge sizes of adapted meshes, as well as the required mesh gradation. Here for instance, an edge can not be more than 1.3 times as large as an edge of a neighboring element.
@@ -75,7 +75,7 @@ To run the mesh adaptation, move to the directory containing the initial mesh (m
   $ python mesh_adaptation_amg.py -f adap_ONERAM6.cfg
 ```
 
-Add "-n 20" if you want to run the CFD in parallel (20 cores).
+Add "-n 8" if you want to run the CFD in parallel (8 cores).
 
 This creates the ./ADAP directory that contains the following output files:
 
