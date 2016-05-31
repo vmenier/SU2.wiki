@@ -85,6 +85,22 @@ ADAP_HGRAD= 1.3
 - ADAP_BACK : if set to YES, a mesh is used to reproject points onto the surface. The name of this mesh is given by ADAP_BACK_NAME, and must be fine enough for the projection to be accurate.
 -  ADAP_HMAX, ADAP_HMIN and ADAP_HGRAD : define the maximal and minimum edge sizes of adapted meshes, as well as the required mesh gradation. Here for instance, an edge can not be more than 1.3 times as large as an edge of a neighboring element.
 
+## Running the test case
+
+To run the mesh adaptation, move to the directory containing the initial mesh (m6_ini.meshb) and the configuration file (adap_ONERAM6.cfg). Then, run the following command:
+
+``
+  $ python mesh_adaptation_amg.py -f adap_ONERAM6.cfg
+```
+
+This creates the ./ADAP directory that contains the following output files:
+
+- ./initial_solution : a directory in which the initial solution was computed,
+- AMG.i.C.job, SU2.i.C.job : the logs of AMG and SU2, i being the current iteration number and C being the corresponding mesh complexity, 
+- ite.i.C.meshb : adapted mesh generated at iteration i and complexity C.
+- ite.i.C.solb : sensor solution computed on ite.i.C.meshb.
+- ite.i.C_restart.solb : corresponding restart solution.
+
 
 
 
