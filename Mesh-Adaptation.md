@@ -101,10 +101,15 @@ This creates the ./ADAP directory that contains the following output files:
 - ite.i.C.solb : sensor solution computed on ite.i.C.meshb.
 - ite.i.C_restart.solb : corresponding restart solution.
 
-## Visualization of the results
+## Visualization
 
-The adapted meshes are written in the Inria mesh format, about which more information can be found here : [https://www.rocq.inria.fr/gamma/gamma/Membres/CIPD/Loic.Marechal/Research/libMesh.html description of the .meshb format].
-These meshes and their corresponding solutions can be visualized using Vizir, a free visualization application : [https://www.rocq.inria.fr/gamma/gamma/vizir/ Download vizir].
+The adapted meshes are written in the Inria mesh format, about which more information can be found here : [description of the .meshb format](https://www.rocq.inria.fr/gamma/gamma/Membres/CIPD/Loic.Marechal/Research/libMesh.html).
+
+These meshes and their corresponding solutions can be visualized using Vizir, a free visualization application : [Download vizir](https://www.rocq.inria.fr/gamma/gamma/vizir/).
+
+SU2 meshes will be added as outputs shortly.
+
+## Results
 
 
 
