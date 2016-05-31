@@ -6,13 +6,13 @@
 
 Iteration | Complexity |  Number of vertices
 --- | --- | ---
-Initial mesh | na | 29410
-1 | 16000 | 44215
-2 | 16000 | 53090
-3 | 16000 | 58353
-4 | 32000 | 101219
-5 | 32000 | 120808
-6 | 32000 | 135983
+Initial mesh | na | 841179
+1 | 320000 | 848937
+2 | 320000 | 1022117
+3 | 320000 | 1169692
+4 | 640000 | 2126739
+5 | 640000 | 2632096
+6 | 640000 | 3019832
 
 
 ![Adap. Initial domain](http://web.stanford.edu/~menier/su2_wiki/CRM_ini_wake_vol.png)
@@ -47,6 +47,5 @@ Figure (7): Final wake.
 ![Adap. Mach](http://web.stanford.edu/~menier/su2_wiki/CRM_clip_3.png)
 
 Figure (8): Perpendicular cuts in the final mesh.
-
 
 
