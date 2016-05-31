@@ -67,3 +67,22 @@ This creates the ./ADAP directory that contains the following output files:
 - ite.i.C.solb : sensor solution computed on ite.i.C.meshb,
 - ite.i.C_restart.solb : corresponding restart solution,
 - ite.i.C_history.dat : convergence history.
+
+## Results
+
+Using this configuration file, 6 adapted meshes are generated at mesh complexities 16000 or 32000. A summary of the meshes generated is presented in Table 1. Views of the couple mesh/solution for different stages of the algorithm are shown in Figures 1 to 6. 
+
+Iteration | Complexity |  Number of vertices
+--- | --- | ---
+Initial mesh | na | 29410
+1 | 16000 | 44215
+2 | 16000 | 53090
+3 | 16000 | 58353
+4 | 32000 | 101219
+5 | 32000 | 120808
+6 | 32000 | 135983
+
+
+![Adap. Initial Mach](http://web.stanford.edu/~menier/su2_wiki/m6_ini_domain.png)
+
+Figure (1): Large view of the initial mesh.
