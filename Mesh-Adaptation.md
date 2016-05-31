@@ -17,7 +17,7 @@ The following tools will be employed:
 
 ## Resources
 
-To run this tutorial, one needs to download a custom version of SU2, which includes the python script that is used to run the adaptive algorithm tt mesh_adaptation_amg.py, as well as updated IOs functions to interface with AMG.~\\
+To run this tutorial, one needs to download a custom version of SU2, which includes the python script that is used to run the adaptive algorithm tt mesh_adaptation_amg.py, as well as updated IOs functions to interface with AMG.
 
 This custom version of SU2 can be downloaded from github using the following commands:
 
@@ -28,7 +28,7 @@ This custom version of SU2 can be downloaded from github using the following com
 
 Then, instructions on how to build the code from source are provided on the [[Download]] and [[Installation]] pages.
 
-Also, one needs to have a compiled version of AMG installed, and the {\tt PATH} variable set adequately:
+Also, one needs to have a compiled version of AMG installed, and the $PATH variable set adequately:
 
 ```
   $ export PATH=$PATH:/path/to/AMG/executable
@@ -79,5 +79,13 @@ ADAP_HMIN= 70
 % Required mesh gradation
 ADAP_HGRAD= 1.3
 ```
+
+-  ADAP_COMPLEXITIES and ADAP_SUBITE : these two keywords define how many iterations of the mesh adaptation loop will be performed and at which mesh complexity. Here for instance, 3 iterations will be performed at mesh complexity $16\,000$ and 3 at 32000 (6 is then the total number of iterations). The mesh complexity  and is correlated to the number of nodes in the adapted mesh: the higher the complexity, the bigger the final mesh.
+-  ADAP_RESTART : if set to YES, the algorithm will start from an initial mesh, restart solution, and sensor, whose names are specified using the keywords ADAP_INI_MESH_FILE, ADAP_INI_RESTART_FILE, and ADAP_INI_SENSOR_FILE, respectively. The restart solution is read by the SU2 to restart the simulation, and the sensor solution is the scalar solution on which the adaptation is based (here, the Mach number).
+- ADAP_BACK : if set to YES, a mesh is used to reproject points onto the surface. The name of this mesh is given by ADAP_BACK_NAME, and must be fine enough for the projection to be accurate.
+-  ADAP_HMAX, ADAP_HMIN and ADAP_HGRAD : define the maximal and minimum edge sizes of adapted meshes, as well as the required mesh gradation. Here for instance, an edge can not be more than 1.3 times as large as an edge of a neighboring element.
+
+
+
 
 
