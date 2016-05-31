@@ -103,8 +103,8 @@ This creates the ./ADAP directory that contains the following output files:
 
 ## Visualization of the results
 
-The adapted meshes are written in the Inria mesh format, about which more information can be found here : [[https://www.rocq.inria.fr/gamma/gamma/Membres/CIPD/Loic.Marechal/Research/libMesh.html|description of the .meshb format]].
-These meshes and their corresponding solutions can be visualized using Vizir, a free visualization application : [[https://www.rocq.inria.fr/gamma/gamma/vizir | Download vizir]].
+The adapted meshes are written in the Inria mesh format, about which more information can be found here : [[https://www.rocq.inria.fr/gamma/gamma/Membres/CIPD/Loic.Marechal/Research/libMesh.html description of the .meshb format]].
+These meshes and their corresponding solutions can be visualized using Vizir, a free visualization application : [[https://www.rocq.inria.fr/gamma/gamma/vizir/  Download vizir]].
 
 
 
