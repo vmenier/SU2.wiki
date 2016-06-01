@@ -44,12 +44,11 @@ Also, one needs to have a compiled version of AMG installed, and the $PATH varia
 
 ## Visualization
 
-The adapted meshes are written in the Inria mesh format, about which information can be found here : [description of the .meshb format](https://www.rocq.inria.fr/gamma/gamma/Membres/CIPD/Loic.Marechal/Research/libMesh.html).
+The adapted meshes are written in the Inria mesh format, about which information can be found here : [description of the .meshb format](https://github.com/vmenier/libMeshb).
 
 These meshes and their corresponding solutions can be visualized using Vizir, a free visualization application : [Download vizir](https://www.rocq.inria.fr/gamma/gamma/vizir/).
 
 SU2 meshes will be added as outputs shortly.
-
 
 
 
