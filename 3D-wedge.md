@@ -6,7 +6,7 @@ Upon completion of this tutorial, the user will be familiar with performing an a
 
 To be able to run this tutorial, one must have the SU2 version that embeds the mesh adaptation script installed. Information on how to download and install this version are provided on the [[Mesh Adaptation]] page.
 
-The files necessary to run the 3D wedge case can be found in /Path/to/SU2/TestCases/mesh_adaptation/3D_WEDGE/.
+The files necessary to run the 3D wedge case can be downloaded here : [Download 3D wedge case](http://web.stanford.edu/~menier/mesh_adaptation_tuto/3D_WEDGE.tar.gz).
 
 They include:
 - adap_wedge.cfg : SU2 input file, 
