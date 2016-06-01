@@ -2,6 +2,19 @@
 
 Upon completion of this tutorial, the user will be familiar with performing an anisotropic mesh adaptation of the flow around a 3D geometry. Geometrical complexity is added compared to the [[3D wedge]] case.
 
+## Resources
+
+To be able to run this tutorial, one must have the SU2 version that embeds the mesh adaptation script installed. Information on how to download and install this version are provided on the [[Mesh Adaptation]] page.
+
+The files necessary to run the 3D wedge case can be downloaded here : [Download Onera M6 wing case](http://web.stanford.edu/~menier/mesh_adaptation_tuto/ONERAM6.tar.gz.Xb2MXkX).
+
+They include:
+- adap_ONERAM6.cfg : SU2 input file, 
+- wedge.meshb : initial (coarse) mesh of the 3D wedge geometry, 
+- initial_restart.solb (optional) : initial restart solution computed on initial.meshb, 
+- initial_mach.solb (optional) : initial mach number, which is used as the sensor for the mesh adaptation process,
+- m6_back.meshb and m6_back.solb : a surface mesh and metric used for surface re-projection.
+
 ## Problem setup
 
 This example uses the geometry and the flow conditions of the [[Inviscid ONERA M6]] case. 
