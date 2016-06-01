@@ -43,12 +43,12 @@ ADAP_SUBITE= (3, 3)
 %
 % Use an initial solution? (YES or NO)
 ADAP_RESTART= NO
-% (if YES), name of the initial mesh
-ADAP_INI_MESH_FILE= initial.meshb
+% Name of the initial mesh
+ADAP_INI_MESH_FILE= CRM.meshb
 % (if YES) name of the initial SU2 restart solution
-ADAP_INI_RESTART_FILE= initial.solb
+ADAP_INI_RESTART_FILE= CRM_restart.solb
 % (if YES) name of the initial sensor solution
-ADAP_INI_SENSOR_FILE= initial_mach.solb
+ADAP_INI_SENSOR_FILE= CRM_mach.solb
 %
 % Use a (fine) back mesh for surface reprojection? (YES or NO)
 ADAP_BACK= YES
