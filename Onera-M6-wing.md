@@ -10,10 +10,10 @@ The files necessary to run the 3D wedge case can be downloaded here : [Download 
 
 They include:
 - adap_ONERAM6.cfg : SU2 input file, 
-- wedge.meshb : initial (coarse) mesh of the 3D wedge geometry, 
+- m6.meshb : initial mesh, 
 - initial_restart.solb (optional) : initial restart solution computed on initial.meshb, 
 - initial_mach.solb (optional) : initial mach number, which is used as the sensor for the mesh adaptation process,
-- m6_back.meshb and m6_back.solb : a surface mesh and metric used for surface re-projection.
+- m6_back.meshb and m6_back.solb (optional) : a surface mesh and metric used for surface re-projection.
 
 ## Problem setup
 
