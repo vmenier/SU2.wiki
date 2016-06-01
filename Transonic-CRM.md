@@ -6,7 +6,7 @@ This tutorial shows an example of how to perform an anisotropic mesh adaptation 
 
 To be able to run this tutorial, one must have the SU2 version that embeds the mesh adaptation script installed. Information on how to download and install this version are provided on the [[Mesh Adaptation]] page.
 
-The files necessary to run the 3D wedge case can be downloaded here : [Download Onera M6 wing case](http://web.stanford.edu/~menier/mesh_adaptation_tuto/ONERAM6.tar.gz.Xb2MXkX).
+The files necessary to run the 3D wedge case can be downloaded here : [Download Onera M6 wing case](http://web.stanford.edu/~menier/mesh_adaptation_tuto/ONERAM6.tar.gz).
 
 They include:
 - adap_euler_CRM.cfg : SU2 input file, 
