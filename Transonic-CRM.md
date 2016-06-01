@@ -2,6 +2,20 @@
 
 This tutorial shows an example of how to perform an anisotropic mesh adaptation of the flow around an aircraft geometry.
 
+## Resources
+
+To be able to run this tutorial, one must have the SU2 version that embeds the mesh adaptation script installed. Information on how to download and install this version are provided on the [[Mesh Adaptation]] page.
+
+The files necessary to run the 3D wedge case can be downloaded here : [Download Onera M6 wing case](http://web.stanford.edu/~menier/mesh_adaptation_tuto/ONERAM6.tar.gz.Xb2MXkX).
+
+They include:
+- adap_euler_CRM.cfg : SU2 input file, 
+- CRM.meshb : initial mesh, 
+- CRM_restart.solb (optional) : initial restart solution computed on initial.meshb, 
+- CRM_mach.solb (optional) : initial mach number, which is used as the sensor for the mesh adaptation process,
+- CRM_back.meshb and CRM_back.solb (optional) : a surface mesh and metric used for surface re-projection.
+
+
 ## Problem setup
 
 The flow conditions used are the following: 
