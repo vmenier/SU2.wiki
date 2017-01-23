@@ -1,5 +1,5 @@
 
-![Logo AMG Adaptive Mesh Generation](http://web.stanford.edu/~menier/mesh_adaptation_tuto/amg_logo.png)
+![Logo AMG Adaptive Mesh Generation](http://web.stanford.edu/~menier/mesh_adaptation_tuto/logo_amg_su2.png)
 
 ## Goals
 
