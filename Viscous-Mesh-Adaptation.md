@@ -7,7 +7,7 @@ This tutorial shows an example of how to perform a viscous anisotropic mesh adap
 
 To be able to run this tutorial, one must have the SU2 version that embeds the mesh adaptation script installed. Information on how to download and install this version are provided on the [[Mesh Adaptation Installation]] page.
 
-The files necessary to run the 3D wedge case can be downloaded here : [Download flyer case](http://web.stanford.edu/~menier/mesh_adaptation_tuto/flyer_ADAP.tar.gz).
+The files necessary to run the 3D RANS flyer case can be downloaded here : [Download flyer case](#).
 
 They include:
 - adap_flyer_rans.cfg : SU2 input file, 
@@ -78,7 +78,7 @@ ADAP_HGRAD= 1.5
 To run the mesh adaptation, move to the directory containing the initial mesh (CRM.meshb) and the configuration file (adap_euler_CRM.cfg). Then, run the following command:
 
 ```
-  $ python mesh_adaptation_amg.py -f adap_euler_CRM.cfg 
+  $ python mesh_adaptation_amg.py -f adap_flyer_rans.cfg 
 ```
 
 Due to the relatively high complexity of this case, it is recommended to run the CFD in parallel. To do so, add "-n 20" to use 20 cores for instance.
@@ -92,48 +92,3 @@ This creates the ./ADAP directory that contains the following output files:
 - ite.i.C_restart.solb : corresponding restart solution,
 - ite.i.C_history.dat : convergence history.
 
-## Results
-
-Iteration | Complexity |  Number of vertices
---- | --- | ---
-Initial mesh | na | 841179
-1 | 320000 | 848937
-2 | 320000 | 1022117
-3 | 320000 | 1169692
-4 | 640000 | 2126739
-5 | 640000 | 2632096
-6 | 640000 | 3019832
-
-
-![Adap. Initial domain](http://web.stanford.edu/~menier/su2_wiki/CRM_ini_wake_vol.png)
-
-Figure (1): Cut in the volume of the initial mesh.
-
-![Adap. Initial surface](http://web.stanford.edu/~menier/su2_wiki/CRM_ini_wing_mesh.png)
-
-Figure (2): Initial surface mesh of the wing.
-
-![Adap. Mach](http://web.stanford.edu/~menier/su2_wiki/CRM_ini_wing_mach.png)
-
-Figure (3): Initial Mach number.
-
-![Adap. Initial domain](http://web.stanford.edu/~menier/su2_wiki/CRM_ite6_wake_vol.png)
-
-Figure (4): Cut in the volume of the final mesh.
-
-![Adap. Initial surface](http://web.stanford.edu/~menier/su2_wiki/CRM_ite6_wing_mesh.png)
-
-Figure (5): Final surface mesh of the wing.
-
-![Adap. Mach](http://web.stanford.edu/~menier/su2_wiki/CRM_ite6_wing_mach.png)
-
-Figure (6): Final Mach number.
-
-
-![Adap. Mach](http://web.stanford.edu/~menier/su2_wiki/CRM_clip_2.png)
-
-Figure (7): Final wake.
-
-![Adap. Mach](http://web.stanford.edu/~menier/su2_wiki/CRM_clip_3.png)
-
-Figure (8): Perpendicular cuts in the final mesh.
