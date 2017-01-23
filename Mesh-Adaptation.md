@@ -1,5 +1,5 @@
 
-![Mesh adaptation algorithm](http://web.stanford.edu/~menier/su2_wiki/adap_amg_su2_collage.png)
+![Logo AMG Adaptive Mesh Generation](http://web.stanford.edu/~menier/mesh_adaptation_tuto/amg_logo.png)
 
 ## Goals
 
@@ -24,7 +24,7 @@ The three test cases we present here are the following:
 
 ## Resources
 
-To run this tutorial, one needs to download a custom version of SU2, which includes the python script that is used to run the adaptive algorithm tt mesh_adaptation_amg.py, as well as updated IOs functions to interface with AMG.
+To run this tutorial, one needs to download a custom version of SU2, which includes the python script that is used to run the adaptive algorithm mesh_adaptation_amg.py, as well as updated IOs functions to interface with AMG.
 
 This custom version of SU2 can be downloaded from github using the following commands:
 
@@ -49,7 +49,6 @@ The adapted meshes are written in the Inria mesh format, about which information
 
 These meshes and their corresponding solutions can be visualized using Vizir, a free visualization application : [Download vizir](https://www.rocq.inria.fr/gamma/gamma/vizir/).
 
-SU2 meshes will be added as outputs shortly.
 
 
 
