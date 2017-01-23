@@ -34,6 +34,6 @@ Instructions on how to install the necessary custom version of SU2 can be found 
 
 ### Viscous mesh adaptation
 
-- [[Flyer]] : Generic space flyer geometry at Mach 2.
+- [[Viscous Mesh Adaptation]] : Generic space flyer geometry at Mach 2.
 
 
