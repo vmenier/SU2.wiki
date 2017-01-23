@@ -11,9 +11,20 @@ The files necessary to run the 3D wedge case can be downloaded here : [Download 
 
 They include:
 - adap_flyer_rans.cfg : SU2 input file, 
-- flyer.meshb : initial mesh containing a boundary layer mesh, 
+- flyer.meshb : initial mesh containing a boundary layer mesh (more details below), 
 - flyer_restart.solb (optional) : initial restart solution computed on initial.meshb, 
 - flyer_mach.solb (optional) : initial mach number, which is used as the sensor for the mesh adaptation process,
+
+### Initial boundary layer mesh
+
+The initial mesh flyer.meshb must contain a boundary layer mesh region that will remain unchanged during the adaptive process. 
+
+To identify which mesh elements belong to the boundary layer and which don't, tetrahedra must be tagged this way:
+- Tag = 0 : tetrahedron does not belong to the boundary layer mesh, 
+- Tag > 0 : tetrahedron does belong to the boundary layer mesh.
+
+
+
 
 ## Problem setup
 
