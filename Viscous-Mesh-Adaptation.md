@@ -19,11 +19,15 @@ They include:
 
 The initial mesh flyer.meshb must contain a boundary layer mesh region that will remain unchanged during the adaptive process. 
 
-To identify which mesh elements belong to the boundary layer and which don't, tetrahedra must be tagged this way:
+To identify which mesh elements belong to the boundary layer and which don't, tetrahedra must be tagged this way (see Figure 1):
 - Tag = 0 : tetrahedron does not belong to the boundary layer mesh, 
 - Tag > 0 : tetrahedron does belong to the boundary layer mesh.
 
 
+
+![Tagged boundary layer mesh region](http://web.stanford.edu/~menier/su2_wiki/flyer_bl.png)
+
+Figure (1): Tagged boundary layer mesh region.
 
 
 ## Problem setup
