@@ -1,4 +1,4 @@
-Three test cases are available:
+Three tutorials are available:
 
 - [[3D wedge]] : simple geometry, oblique shock capturing,  light meshes (10000 vertices), 
 - [[Onera M6 wing]] : capture of a lambda shock, around 136000 vertices in the final mesh, 
