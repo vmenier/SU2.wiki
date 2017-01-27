@@ -75,13 +75,13 @@ ADAP_HGRAD= 1.5
 
 ## Running the test case
 
-To run the mesh adaptation, move to the directory containing the initial mesh (CRM.meshb) and the configuration file (adap_euler_CRM.cfg). Then, run the following command:
+To run the mesh adaptation, move to the directory containing the initial mesh (flyer.meshb) and the configuration file (adap_flyer_rans.cfg). Then, run the following command:
 
 ```
-  $ python mesh_adaptation_amg.py -f adap_flyer_rans.cfg 
+  $ python mesh_adaptation_amg.py -f adap_flyer_rans.cfg -n 20
 ```
 
-Due to the relatively high complexity of this case, it is recommended to run the CFD in parallel. To do so, add "-n 20" to use 20 cores for instance.
+Due to the relatively high mesh complexity of this case, it is recommended to run the CFD in parallel. To do so, add "-n 20" to use 20 cores for instance.
 
 This creates the ./ADAP directory that contains the following output files:
 
