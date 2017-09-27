@@ -7,7 +7,7 @@ This custom version of SU2 can be downloaded from github using the following com
 ```
   $ git clone https://github.com/vmenier/SU2.git
   $ cd SU2
-  $ git checkout meshadaptation
+  $ git checkout darpa
 ```
 
 Then, instructions on how to build the code from source are provided on the [[Download]] and [[Installation]] pages.
