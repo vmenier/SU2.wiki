@@ -1,6 +1,5 @@
 
-![Logo AMG Adaptive Mesh Generation](http://pages.saclay.inria.fr/adrien.loseille/imgs/main/AMG-logo.jpg)  
-![Logo AMG Adaptive Mesh Generation](http://pages.saclay.inria.fr/adrien.loseille/imgs/main/SU2-logo.jpg)
+![Logo AMG Adaptive Mesh Generation](http://pages.saclay.inria.fr/adrien.loseille/imgs/main/AMG-logo.jpg) ![Logo AMG Adaptive Mesh Generation](http://pages.saclay.inria.fr/adrien.loseille/imgs/main/SU2-logo.jpg)
 ## Goals
 
 Upon completion of one of these tutorials, the user will be familiar with performing an anisotropic mesh adaptation of the flow around a 3D geometry, using the SU2 suite and AMG, the adaptive remesher developed at Inria (France). The whole adaptive process is driven by a python script and does not require any knowledge about mesh adaptation from the user.
