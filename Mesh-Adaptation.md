@@ -1,5 +1,5 @@
 
-![Logo AMG Adaptive Mesh Generation](http://web.stanford.edu/~menier/mesh_adaptation_tuto/logo_amg_su2.png)
+![Logo AMG Adaptive Mesh Generation](http://pages.saclay.inria.fr/adrien.loseille/imgs/main/AMG-logo.jpg)
 
 ## Goals
 
@@ -35,5 +35,4 @@ Instructions on how to install the necessary custom version of SU2 can be found 
 ### Viscous mesh adaptation
 
 - [[Viscous Mesh Adaptation]] : Generic space flyer geometry at Mach 2.
-
 
